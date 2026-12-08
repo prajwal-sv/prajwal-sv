@@ -12,6 +12,7 @@ ASSETS.mkdir(exist_ok=True)
 # ---------------------------------------------------------------- CONFIG
 HANDLE = "prajwal-sv"
 HOST = "ai-lab"
+PORTFOLIO_URL = "https://prajwal-portfolio-one-gamma.vercel.app/"
 TECH = ["Python", "C++", "TensorFlow", "PyTorch", "scikit-learn", "Keras", "NLP", "RAG",
         "Computer Vision", "Deep Learning", "FastAPI", "Streamlit", "Pandas", "NumPy",
         "Docker", "MongoDB", "MySQL", "Git"]
@@ -218,10 +219,48 @@ def loss_curve():
 
 
 
+def portfolio_card():
+    """Clickable (wrap in a link) terminal-style card that points to the portfolio."""
+    W, H = 800, 120
+    url = PORTFOLIO_URL.rstrip("/")
+    shown = url.replace("https://", "")
+    globe = ""
+    for rx, d, b in ((26, 6, 0), (26, 6, -3)):
+        globe += (f'<ellipse cx="0" cy="0" rx="{rx}" ry="26" fill="none" stroke="{GREEN}" stroke-width="1.2" opacity="0.8">'
+                  f'<animate attributeName="rx" values="26;18;8;1;8;18;26" dur="{d}s" begin="{b}s" repeatCount="indefinite"/></ellipse>')
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}" role="img" aria-label="Open my portfolio at {shown}">
+<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{BG}" stroke="{LINE}"/>
+<g transform="translate(70,60)">
+<circle r="26" fill="#0f2a18" stroke="{GREEN}" stroke-width="1.6"/>
+<line x1="-26" y1="0" x2="26" y2="0" stroke="{GREEN}" stroke-opacity="0.5"/>
+<line x1="-22" y1="-12" x2="22" y2="-12" stroke="{GREEN}" stroke-opacity="0.35"/><line x1="-22" y1="12" x2="22" y2="12" stroke="{GREEN}" stroke-opacity="0.35"/>
+{globe}
+<circle r="34" fill="none" stroke="{GREEN}" stroke-opacity="0.3" stroke-dasharray="3 7"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></circle>
+</g>
+<text x="130" y="48" fill="{GREEN}" font-size="15" font-weight="700">$</text>
+<text x="148" y="48" fill="{TEXT}" font-size="15" textLength="126" lengthAdjust="spacingAndGlyphs">open portfolio</text>
+<rect x="{148 + 14 * 9 + 6}" y="34" width="9" height="17" fill="{GREEN}"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+<text x="130" y="78" fill="{CYAN}" font-size="14" text-decoration="underline">{shown}</text>
+<text x="130" y="100" fill="{GRAY}" font-size="11">view my work online</text>
+<g>
+<rect x="598" y="38" width="172" height="44" rx="10" fill="#0f2a18" stroke="{GREEN}" stroke-width="1.6">
+<animate attributeName="stroke-opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></rect>
+<rect x="598" y="38" width="172" height="44" rx="10" fill="none" stroke="{GREEN}" stroke-width="6" opacity="0.15" filter="url(#blur)">
+<animate attributeName="opacity" values="0.05;0.3;0.05" dur="2s" repeatCount="indefinite"/></rect>
+<text x="634" y="66" fill="{GREEN}" font-size="15" font-weight="700" letter-spacing="2">LAUNCH</text>
+<g fill="none" stroke="{GREEN}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M722,68 L738,52 M728,52 H738 V62"><animateTransform attributeName="transform" type="translate" values="0 0;3 -3;0 0" dur="1.2s" repeatCount="indefinite"/></path></g>
+</g>
+<defs><filter id="blur" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+</svg>'''
+    (ASSETS / "portfolio.svg").write_text(svg)
+
+
 if __name__ == "__main__":
     hero()
     neural()
     marquee()
     divider()
     loss_curve()
+    portfolio_card()
     print("built:", ", ".join(sorted(p.name for p in ASSETS.glob("*.svg"))))

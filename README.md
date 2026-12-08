@@ -8,6 +8,7 @@
 
 <a href="https://www.linkedin.com/in/prajwal-wankhede-22388628a"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=3FB950" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/prajwal__sv/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=3FB950" alt="LeetCode" /></a>
+<a href="https://prajwal-portfolio-one-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" /></a>
 <a href="mailto:prajwalwankhede890@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=prajwal-sv&style=for-the-badge&color=0D1117&labelColor=0D1117&label=VIEWS" alt="profile views" />
 
@@ -29,6 +30,16 @@ exploring  : RAG, NLP and computer vision
 practising : DSA on LeetCode
 motto      : "Create something that doesn't exist yet."
 ```
+
+```console
+$ open portfolio
+```
+
+<div align="center">
+  <a href="https://prajwal-portfolio-one-gamma.vercel.app/">
+    <img src="assets/portfolio.svg" alt="Open my portfolio" width="100%" />
+  </a>
+</div>
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
 
@@ -118,11 +129,11 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**UPI_Fraud_Detection**](https://github.com/prajwal-sv/UPI_Fraud_Detection) | Machine Learning based UPI Fraud Detection System using Python and Streamlit. | `Jupyter Notebook` | 2 | today |
-| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-Powered Smart Learning & Career Assistant (course-long project) | `Jupyter Notebook` | 1 | today |
-| [**Deep-Learning**](https://github.com/prajwal-sv/Deep-Learning) |  | `Jupyter Notebook` | 0 | 3d ago |
-| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `HTML` | 5 | 13d ago |
-| [**Machine-Learning**](https://github.com/prajwal-sv/Machine-Learning) |  This Machine Learning Python Repository serves as a comprehensive, end-to-end curriculum ... | `Jupyter Notebook` | 0 | 13d ago |
+| [**hotel-booking-analysis**](https://github.com/prajwal-sv/hotel-booking-analysis) | End-to-end analysis of 119K hotel bookings with hypothesis tests | `Jupyter Notebook` | 1 | - |
+| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations | `HTML` | 5 | - |
+| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-powered smart learning and career assistant | `Jupyter Notebook` | 1 | - |
+| [**Algerian-Forest-Fires-Dataset---Project-**](https://github.com/prajwal-sv/Algerian-Forest-Fires-Dataset---Project-) | ML on Algerian forest-fire records | `Jupyter Notebook` | 0 | - |
+| [**Machine-Learning**](https://github.com/prajwal-sv/Machine-Learning) | End-to-end ML curriculum from Python to deployment | `Jupyter Notebook` | 0 | - |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
@@ -150,14 +161,14 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <br>
 
 > [!TIP]
-> Working on something with ML, data, or RAG? I'd love to hear about it. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/prajwal-wankhede-22388628a) or [email](mailto:prajwalwankhede890@gmail.com).
+> Working on something with ML, data, or RAG? I'd love to hear about it. See more of my work on my [portfolio](https://prajwal-portfolio-one-gamma.vercel.app/), or reach me on [LinkedIn](https://www.linkedin.com/in/prajwal-wankhede-22388628a) or [email](mailto:prajwalwankhede890@gmail.com).
 
 <div align="center">
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-11-26 10:05 UTC</sub>
+<sub>last synced: seed data</sub>
 <!--SYNC_END-->
 
 `exit 0`
