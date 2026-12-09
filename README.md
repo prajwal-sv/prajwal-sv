@@ -132,8 +132,8 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 | [**study-companion**](https://github.com/prajwal-sv/study-companion) |  | `Python` | 1 | today |
 | [**prajwal_portfolio**](https://github.com/prajwal-sv/prajwal_portfolio) |  | `TypeScript` | 0 | today |
 | [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | A Django and React-based crop recommendation system that uses seven soil and climate measu... | `JavaScript` | 0 | 10d ago |
-| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `Python` | 5 | 10d ago |
-| [**Deep-Learning**](https://github.com/prajwal-sv/Deep-Learning) |  | `Jupyter Notebook` | 0 | 10d ago |
+| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `Python` | 5 | 11d ago |
+| [**Deep-Learning**](https://github.com/prajwal-sv/Deep-Learning) |  | `Jupyter Notebook` | 0 | 11d ago |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
@@ -168,7 +168,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-08 22:58 UTC</sub>
+<sub>last synced: 2026-12-09 09:14 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
