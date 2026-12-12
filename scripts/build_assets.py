@@ -12,7 +12,7 @@ ASSETS.mkdir(exist_ok=True)
 # ---------------------------------------------------------------- CONFIG
 HANDLE = "prajwal-sv"
 HOST = "ai-lab"
-PORTFOLIO_URL = "https://prajwal-portfolio-one-gamma.vercel.app/"
+PORTFOLIO_URL = "https://prajwal-wankhede.vercel.app/"
 TECH = ["Python", "C++", "TensorFlow", "PyTorch", "scikit-learn", "Keras", "NLP", "RAG",
         "Computer Vision", "Deep Learning", "FastAPI", "Streamlit", "Pandas", "NumPy",
         "Docker", "MongoDB", "MySQL", "Git"]
