@@ -129,11 +129,11 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**SignVerify**](https://github.com/prajwal-sv/SignVerify) |  | `Jupyter Notebook` | 0 | today |
-| [**study-companion**](https://github.com/prajwal-sv/study-companion) |  | `Python` | 1 | 3d ago |
-| [**prajwal_portfolio**](https://github.com/prajwal-sv/prajwal_portfolio) |  | `TypeScript` | 0 | 3d ago |
-| [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | A Django and React-based crop recommendation system that uses seven soil and climate measu... | `JavaScript` | 0 | 13d ago |
-| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `Python` | 5 | 13d ago |
+| [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | A deep learning system that compares two signature images and predicts whether they were w... | `Jupyter Notebook` | 0 | today |
+| [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | today |
+| [**study-companion**](https://github.com/prajwal-sv/study-companion) | AI Study Companion is a web app for studying from your own notes. Upload PDFs, ask questio... | `Python` | 1 | 3d ago |
+| [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | A Django and React-based crop recommendation system that uses seven soil and climate measu... | `JavaScript` | 1 | 14d ago |
+| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `Python` | 5 | 14d ago |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
@@ -168,7 +168,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-12 09:06 UTC</sub>
+<sub>last synced: 2026-12-13 03:49 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
