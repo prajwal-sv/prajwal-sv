@@ -118,9 +118,12 @@ $ ls -la ~/projects/featured
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
+| [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | Siamese CNN that checks whether two signatures were written by the same person. Runs in the browser; 80.3% test accuracy on writers it never saw. [Live demo](https://signverify-frontend.vercel.app/) | `Python` `TensorFlow` `TF.js` |
+| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) | Fraud monitoring platform, in progress. Phase 1 covers the project setup, website layout and core API | `Python` `TypeScript` |
+| [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | Explainable crop recommendation: 7 soil and climate inputs, 22 crops, 99.55% accuracy on the held-out split of the bundled dataset | `Python` `scikit-learn` `Django` `React` |
+| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for Mumbai air quality and temperature, with an honest test of next-day PM2.5 forecasting | `Python` `Streamlit` |
+| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | Course-long AI project. V1 predicts student performance and is deployed as a live app. [Live app](https://aislca-student-performance.streamlit.app/) | `Python` `scikit-learn` `Streamlit` |
 | [**hotel-booking-analysis**](https://github.com/prajwal-sv/hotel-booking-analysis) | Analysis of 119K bookings: cleaning, EDA, 5 hypothesis tests and ranked recommendations to cut cancellations | `Python` `Jupyter` |
-| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai stations: PM2.5, PM10, temperature, station map and a data-quality page | `Python` `Streamlit` |
-| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-powered smart learning and career assistant | `Python` `Jupyter` |
 
 ```console
 $ git log --all --since="recent" --stat   # auto-updated every 6 hours
@@ -129,11 +132,11 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**hotel-booking-analysis**](https://github.com/prajwal-sv/hotel-booking-analysis) | End-to-end analysis of 119K hotel bookings with hypothesis tests | `Jupyter Notebook` | 1 | - |
-| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations | `HTML` | 5 | - |
-| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-powered smart learning and career assistant | `Jupyter Notebook` | 1 | - |
-| [**Algerian-Forest-Fires-Dataset---Project-**](https://github.com/prajwal-sv/Algerian-Forest-Fires-Dataset---Project-) | ML on Algerian forest-fire records | `Jupyter Notebook` | 0 | - |
-| [**Machine-Learning**](https://github.com/prajwal-sv/Machine-Learning) | End-to-end ML curriculum from Python to deployment | `Jupyter Notebook` | 0 | - |
+| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) | Fraud monitoring platform. Current state: Phase 1 (project setup, website layout, core API... | `TypeScript` | 0 | 13 Dec 2026 |
+| [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | A deep learning system that compares two signature images and predicts whether they were w... | `Jupyter Notebook` | 0 | 12 Dec 2026 |
+| [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | 12 Dec 2026 |
+| [**study-companion**](https://github.com/prajwal-sv/study-companion) | AI Study Companion is a web app for studying from your own notes: upload PDFs, ask grounde... | `Python` | 1 | 09 Dec 2026 |
+| [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | A Django and React crop recommendation system that predicts one of 22 crops from seven soi... | `JavaScript` | 1 | 28 Nov 2026 |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>

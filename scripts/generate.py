@@ -31,14 +31,14 @@ LANG_COLORS = {"Jupyter Notebook": "#DA5B0B", "Python": "#3572A5", "HTML": "#e34
                "TypeScript": "#3178c6", "Java": "#b07219", "Other": "#6e7681"}
 
 SEED_DATA = {
-    "repos": 24, "stars": 7, "followers": 6, "following": 6, "contributions": None,
-    "languages": {"Jupyter Notebook": 4, "Python": 1, "HTML": 1},
+    "repos": 28, "stars": 10, "followers": 6, "following": 6, "contributions": None,
+    "languages": {"Jupyter Notebook": 13, "JavaScript": 4, "Python": 3, "TypeScript": 2, "Java": 2, "C++": 1, "HTML": 1},
     "recent": [
-        ("hotel-booking-analysis", "End-to-end analysis of 119K hotel bookings with hypothesis tests", "Jupyter Notebook", 1, None),
-        ("mumbai-heat-aq-risk", "Streamlit dashboard for 23 Mumbai monitoring stations", "HTML", 5, None),
-        ("AI-Learning-Career-Assistant", "AI-powered smart learning and career assistant", "Jupyter Notebook", 1, None),
-        ("Algerian-Forest-Fires-Dataset---Project-", "ML on Algerian forest-fire records", "Jupyter Notebook", 0, None),
-        ("Machine-Learning", "End-to-end ML curriculum from Python to deployment", "Jupyter Notebook", 0, None),
+        ("financial-fraud-intelligence", "Fraud monitoring platform. Current state: Phase 1 (project setup, website layout, core API).", "TypeScript", 0, "2026-12-13T07:29:50Z"),
+        ("SignVerify", "A deep learning system that compares two signature images and predicts whether they were written by the same person.", "Jupyter Notebook", 0, "2026-12-12T16:06:19Z"),
+        ("prajwal-portfolio", "Personal portfolio website showcasing my projects, skills, experience, and background as a developer.", "TypeScript", 0, "2026-12-12T15:40:51Z"),
+        ("study-companion", "AI Study Companion is a web app for studying from your own notes: upload PDFs, ask grounded questions, practise with quizzes.", "Python", 1, "2026-12-09T04:03:35Z"),
+        ("Soil-Analysis", "A Django and React crop recommendation system that predicts one of 22 crops from seven soil and climate measurements.", "JavaScript", 1, "2026-11-28T13:29:11Z"),
     ],
 }
 
@@ -60,6 +60,22 @@ def http(url, body=None, headers=None):
     req = urllib.request.Request(url, data=data, headers=h)
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
+
+
+def readme_blurb(repo):
+    """First plain sentence of the repo README, used when the repo has no description."""
+    try:
+        req = urllib.request.Request(f"https://raw.githubusercontent.com/{USER}/{repo}/HEAD/README.md",
+                                     headers={"User-Agent": "profile-readme-bot"})
+        for line in urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace").splitlines():
+            line = line.strip()
+            if not line or line[0] in "#>![<|-`*=":
+                continue
+            line = re.sub(r"[*_`]|\[([^\]]*)\]\([^)]*\)", r"\1", line)
+            return line
+    except Exception:
+        pass
+    return ""
 
 
 def fetch_github():
@@ -87,7 +103,7 @@ def fetch_github():
             contrib = http("https://api.github.com/graphql", q)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
         except Exception:
             pass
-    recent = [(r["name"], r["description"] or "", r["language"] or "", r["stargazers_count"], r["pushed_at"])
+    recent = [(r["name"], r["description"] or readme_blurb(r["name"]), r["language"] or "", r["stargazers_count"], r["pushed_at"])
               for r in sorted(own, key=lambda r: r["pushed_at"], reverse=True) if r["name"].lower() != USER.lower()][:5]
     return {"repos": user["public_repos"], "stars": sum(r["stargazers_count"] for r in own),
             "followers": user["followers"], "following": user["following"],
@@ -179,10 +195,10 @@ def render_leetcode(lc):
 
 
 def ago(iso):
+    """Last-updated date, e.g. '13 Dec 2026'."""
     if not iso:
         return "-"
-    d = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))).days
-    return "today" if d < 1 else f"{d}d ago" if d < 30 else f"{d // 30}mo ago"
+    return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime("%d %b %Y")
 
 
 def recent_table(recent):
