@@ -241,7 +241,7 @@ def portfolio_card():
 <text x="148" y="48" fill="{TEXT}" font-size="15" textLength="126" lengthAdjust="spacingAndGlyphs">open portfolio</text>
 <rect x="{148 + 14 * 9 + 6}" y="34" width="9" height="17" fill="{GREEN}"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
 <text x="130" y="78" fill="{CYAN}" font-size="14" text-decoration="underline">{shown}</text>
-<text x="130" y="100" fill="{GRAY}" font-size="11">view my work online</text>
+<text x="130" y="100" fill="{GRAY}" font-size="11">The Human Side of Intelligence</text>
 <g>
 <rect x="598" y="38" width="172" height="44" rx="10" fill="#0f2a18" stroke="{GREEN}" stroke-width="1.6">
 <animate attributeName="stroke-opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></rect>

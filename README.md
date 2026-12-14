@@ -8,7 +8,7 @@
 
 <a href="https://www.linkedin.com/in/prajwal-wankhede-22388628a"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=3FB950" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/u/prajwal__sv/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=3FB950" alt="LeetCode" /></a>
-<a href="https://prajwal-portfolio-one-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" /></a>
+<a href="https://prajwal-wankhede.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=3FB950" alt="Portfolio" /></a>
 <a href="mailto:prajwalwankhede890@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=prajwal-sv&style=for-the-badge&color=0D1117&labelColor=0D1117&label=VIEWS" alt="profile views" />
 
@@ -36,7 +36,7 @@ $ open portfolio
 ```
 
 <div align="center">
-  <a href="https://prajwal-portfolio-one-gamma.vercel.app/">
+  <a href="https://prajwal-wankhede.vercel.app/">
     <img src="assets/portfolio.svg" alt="Open my portfolio" width="100%" />
   </a>
 </div>
@@ -129,11 +129,11 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) |  | `TypeScript` | 0 | today |
-| [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | A deep learning system that compares two signature images and predicts whether they were w... | `Jupyter Notebook` | 0 | 1d ago |
-| [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | 1d ago |
-| [**study-companion**](https://github.com/prajwal-sv/study-companion) | AI Study Companion is a web app for studying from your own notes. Upload PDFs, ask questio... | `Python` | 1 | 4d ago |
-| [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | A Django and React-based crop recommendation system that uses seven soil and climate measu... | `JavaScript` | 1 | 15d ago |
+| [**hotel-booking-analysis**](https://github.com/prajwal-sv/hotel-booking-analysis) | End-to-end analysis of 119K hotel bookings with hypothesis tests | `Jupyter Notebook` | 1 | - |
+| [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations | `HTML` | 5 | - |
+| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-powered smart learning and career assistant | `Jupyter Notebook` | 1 | - |
+| [**Algerian-Forest-Fires-Dataset---Project-**](https://github.com/prajwal-sv/Algerian-Forest-Fires-Dataset---Project-) | ML on Algerian forest-fire records | `Jupyter Notebook` | 0 | - |
+| [**Machine-Learning**](https://github.com/prajwal-sv/Machine-Learning) | End-to-end ML curriculum from Python to deployment | `Jupyter Notebook` | 0 | - |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
@@ -161,14 +161,14 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <br>
 
 > [!TIP]
-> Working on something with ML, data, or RAG? I'd love to hear about it. See more of my work on my [portfolio](https://prajwal-portfolio-one-gamma.vercel.app/), or reach me on [LinkedIn](https://www.linkedin.com/in/prajwal-wankhede-22388628a) or [email](mailto:prajwalwankhede890@gmail.com).
+> Working on something with ML, data, or RAG? I'd love to hear about it. See more of my work on my [portfolio](https://prajwal-wankhede.vercel.app/), or reach me on [LinkedIn](https://www.linkedin.com/in/prajwal-wankhede-22388628a) or [email](mailto:prajwalwankhede890@gmail.com).
 
 <div align="center">
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-13 20:49 UTC</sub>
+<sub>last synced: seed data</sub>
 <!--SYNC_END-->
 
 `exit 0`
