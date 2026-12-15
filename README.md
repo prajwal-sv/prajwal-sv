@@ -132,9 +132,9 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) | Fraud monitoring platform. Current state: Phase 1 (project setup, website layout, core API... | `TypeScript` | 0 | 13 Dec 2026 |
+| [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | 15 Dec 2026 |
+| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) | A web app that checks bank transactions for possible fraud, explains the result, | `Python` | 0 | 15 Dec 2026 |
 | [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | A deep learning system that compares two signature images and predicts whether they were w... | `Jupyter Notebook` | 0 | 12 Dec 2026 |
-| [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | 12 Dec 2026 |
 | [**study-companion**](https://github.com/prajwal-sv/study-companion) | AI Study Companion is a web app for studying from your own notes. Upload PDFs, ask questio... | `Python` | 1 | 09 Dec 2026 |
 | [**Soil-Analysis**](https://github.com/prajwal-sv/Soil-Analysis) | A Django and React-based crop recommendation system that uses seven soil and climate measu... | `JavaScript` | 1 | 28 Nov 2026 |
 <!--RECENT_END-->
@@ -171,7 +171,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-14 12:32 UTC</sub>
+<sub>last synced: 2026-12-15 13:39 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
