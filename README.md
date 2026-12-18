@@ -132,7 +132,7 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) | A web app that checks bank and card transactions for possible fraud, explains the | `Python` | 0 | 17 Dec 2026 |
+| [**financial-fraud-intelligence**](https://github.com/prajwal-sv/financial-fraud-intelligence) |  | `-` | 0 | 18 Dec 2026 |
 | [**paperlens**](https://github.com/prajwal-sv/paperlens) | AI-powered academic research paper analyser. Phase 1 is the foundation: | `Python` | 0 | 16 Dec 2026 |
 | [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | 15 Dec 2026 |
 | [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | A deep learning system that compares two signature images and predicts whether they were w... | `Jupyter Notebook` | 0 | 12 Dec 2026 |
@@ -171,7 +171,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-18 03:43 UTC</sub>
+<sub>last synced: 2026-12-18 11:54 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
