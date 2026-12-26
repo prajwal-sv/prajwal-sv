@@ -132,11 +132,11 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
+| [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-Powered Smart Learning & Career Assistant (course-long project) | `Jupyter Notebook` | 0 | 26 Dec 2026 |
 | [**gaia**](https://github.com/prajwal-sv/gaia) | title: GAIA Agentic RAG Free | `Python` | 0 | 25 Dec 2026 |
 | [**prajwal-portfolio**](https://github.com/prajwal-sv/prajwal-portfolio) | Personal portfolio website showcasing my projects, skills, experience, and background as a... | `TypeScript` | 0 | 22 Dec 2026 |
 | [**OllamaTalk**](https://github.com/prajwal-sv/OllamaTalk) | OllamaTalk is a free AI chatbot built with Next.js and Groq API, evolving from a Python + ... | `Python` | 0 | 21 Dec 2026 |
 | [**paperlens**](https://github.com/prajwal-sv/paperlens) | AI-powered academic research paper analyser. Phase 1 is the foundation: | `Python` | 0 | 19 Dec 2026 |
-| [**SignVerify**](https://github.com/prajwal-sv/SignVerify) | A deep learning system that compares two signature images and predicts whether they were w... | `Jupyter Notebook` | 0 | 12 Dec 2026 |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
@@ -171,7 +171,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-26 04:20 UTC</sub>
+<sub>last synced: 2026-12-26 12:19 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
