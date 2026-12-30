@@ -132,11 +132,11 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
-| [**ORCHESTRIX**](https://github.com/prajwal-sv/ORCHESTRIX) | ORCHESTRIX is a local-first, multi-agent AI software development platform where specialize... | `Python` | 0 | 29 Dec 2026 |
+| [**MLops**](https://github.com/prajwal-sv/MLops) |  | `-` | 0 | 30 Dec 2026 |
+| [**ORCHESTRIX**](https://github.com/prajwal-sv/ORCHESTRIX) | ORCHESTRIX is a local-first, multi-agent AI software development platform where specialize... | `Python` | 0 | 30 Dec 2026 |
 | [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `Python` | 5 | 28 Dec 2026 |
 | [**relaykit**](https://github.com/prajwal-sv/relaykit) |  | `-` | 0 | 26 Dec 2026 |
 | [**AI-Learning-Career-Assistant**](https://github.com/prajwal-sv/AI-Learning-Career-Assistant) | AI-Powered Smart Learning & Career Assistant (course-long project) | `Jupyter Notebook` | 0 | 26 Dec 2026 |
-| [**gaia**](https://github.com/prajwal-sv/gaia) | title: GAIA Agentic RAG Free | `Python` | 0 | 25 Dec 2026 |
 <!--RECENT_END-->
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%" /></div>
@@ -171,7 +171,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2026-12-30 04:43 UTC</sub>
+<sub>last synced: 2026-12-30 13:34 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
