@@ -132,10 +132,10 @@ $ git log --all --since="recent" --stat   # auto-updated every 6 hours
 <!--RECENT_START-->
 | Repo | What it is | Lang | Stars | Updated |
 | :-- | :-- | :-- | :-: | :-: |
+| [**ORCHESTRIX**](https://github.com/prajwal-sv/ORCHESTRIX) | ORCHESTRIX is a local-first, multi-agent AI software development platform where specialize... | `Python` | 0 | 01 Jan 2027 |
 | [**NLP**](https://github.com/prajwal-sv/NLP) | For each topic: | `-` | 0 | 31 Dec 2026 |
 | [**Deep-Learning**](https://github.com/prajwal-sv/Deep-Learning) | 1. Start here — how to read these notes | `Jupyter Notebook` | 0 | 31 Dec 2026 |
 | [**MLops**](https://github.com/prajwal-sv/MLops) |  | `-` | 0 | 31 Dec 2026 |
-| [**ORCHESTRIX**](https://github.com/prajwal-sv/ORCHESTRIX) | ORCHESTRIX is a local-first, multi-agent AI software development platform where specialize... | `Python` | 0 | 30 Dec 2026 |
 | [**mumbai-heat-aq-risk**](https://github.com/prajwal-sv/mumbai-heat-aq-risk) | Streamlit dashboard for 23 Mumbai monitoring stations: latest PM2.5, PM10 and temperature ... | `Python` | 5 | 28 Dec 2026 |
 <!--RECENT_END-->
 
@@ -171,7 +171,7 @@ $ ./harvest --commits   # a drone sweeps my real contribution graph
 <img src="assets/divider.svg" alt="" width="100%" />
 
 <!--SYNC_START-->
-<sub>last synced: 2027-01-01 05:04 UTC</sub>
+<sub>last synced: 2027-01-01 14:25 UTC</sub>
 <!--SYNC_END-->
 
 `exit 0`
